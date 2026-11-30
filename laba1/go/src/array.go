@@ -1,46 +1,30 @@
-package dbms
+package src
 
-import (
-	"fmt"
-	"strconv"
-	"strings"
-)
+import "strconv"
 
 type Array struct {
 	Items []string
 }
 
-func (a *Array) Push(val string, idx int) {
-	if idx < 0 || idx >= len(a.Items) {
-		a.Items = append(a.Items, val)
-	} else {
-		a.Items = append(a.Items[:idx], append([]string{val}, a.Items[idx:]...)...)
-	}
+func (a *Array) Push(val string) {
+	a.Items = append(a.Items, val)
 }
 
-func (a *Array) Del(idx int) bool {
-	if idx < 0 || idx >= len(a.Items) {
-		return false
-	}
-	a.Items = append(a.Items[:idx], a.Items[idx+1:]...)
-	return true
+func (a *Array) Len() int {
+	return len(a.Items)
 }
 
 func (a *Array) Get(idx int) string {
-	if idx < 0 || idx >= len(a.Items) {
-		return "ERROR"
+	if idx >= 0 && idx < len(a.Items) {
+		return a.Items[idx]
 	}
-	return a.Items[idx]
+	return ""
 }
 
-func (a *Array) Replace(idx int, val string) bool {
-	if idx < 0 || idx >= len(a.Items) {
-		return false
+func (a *Array) Save() string {
+	res := strconv.Itoa(len(a.Items))
+	for _, v := range a.Items {
+		res += " " + v
 	}
-	a.Items[idx] = val
-	return true
-}
-
-func (a *Array) Print() {
-	fmt.Println(strings.Join(a.Items, " "))
+	return res
 }

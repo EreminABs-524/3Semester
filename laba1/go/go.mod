@@ -1,3 +1,3 @@
-module laba1go
+module lab
 
 go 1.22.2
