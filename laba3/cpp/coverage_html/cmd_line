@@ -1,0 +1,1 @@
+genhtml --ignore-errors mismatch,source,category --rc geninfo_unexecuted_blocks=1 coverage.info --output-directory coverage_html
