@@ -1,0 +1,7 @@
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/sync_lib.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/lab4.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/lab4_part1.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/lab4_part2.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/lab4_part3.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/edit_cache.dir
+/home/hupt/Works/3sem/laba4/build/CMakeFiles/rebuild_cache.dir

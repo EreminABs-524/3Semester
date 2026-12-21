@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lab4_part2.dir/src/main.cpp.o CMakeFiles/lab4_part2.dir/src/part2.cpp.o -o lab4_part2  libsync_lib.a 

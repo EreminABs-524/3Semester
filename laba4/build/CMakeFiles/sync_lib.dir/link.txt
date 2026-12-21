@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsync_lib.a CMakeFiles/sync_lib.dir/src/sync_primitives.cpp.o
+/usr/bin/ranlib libsync_lib.a
