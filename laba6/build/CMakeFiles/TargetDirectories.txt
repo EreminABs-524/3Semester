@@ -1,0 +1,3 @@
+/home/hupt/Works/3sem/laba6/build/CMakeFiles/lab6.dir
+/home/hupt/Works/3sem/laba6/build/CMakeFiles/edit_cache.dir
+/home/hupt/Works/3sem/laba6/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lab6.dir/src/main.cpp.o CMakeFiles/lab6.dir/src/Database.cpp.o -o lab6  /usr/lib/x86_64-linux-gnu/libpq.so 
