@@ -1,0 +1,4 @@
+/home/hupt/Works/3sem/laba5/build/CMakeFiles/lab5_console.dir
+/home/hupt/Works/3sem/laba5/build/CMakeFiles/lab5_sfml.dir
+/home/hupt/Works/3sem/laba5/build/CMakeFiles/edit_cache.dir
+/home/hupt/Works/3sem/laba5/build/CMakeFiles/rebuild_cache.dir

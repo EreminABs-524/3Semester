@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lab5_console.dir/src/main.cpp.o CMakeFiles/lab5_console.dir/src/CellFactory.cpp.o CMakeFiles/lab5_console.dir/src/Difficulty.cpp.o CMakeFiles/lab5_console.dir/src/Board.cpp.o CMakeFiles/lab5_console.dir/src/Game.cpp.o -o lab5_console 
